@@ -1,0 +1,39 @@
+Но этоне правдда 
+
+landscape-graph/
+│
+├── .gitignore
+├── README.md
+├── requirements.txt
+├── LICENSE
+│
+├── src/
+│   ├── __init__.py
+│   ├── models.py                 # Структуры данных (Player, Link, Event)
+│   ├── data_store.py             # Хранилище (память + JSON)
+│   ├── player_config.py          # Демо-данные
+│   ├── visualizer.py             # Визуализация графа (pyvis)
+│   ├── heuristics.py             # Эвристики для предложения связей
+│   ├── logger.py                 # Логирование
+│   ├── cli.py                    # CLI-интерфейс управления
+│   └── main.py                   # Точка входа для визуализации
+│
+├── data/
+│   └── data.json                 # Экспортированные данные (создаётся при export)
+│
+├── logs/
+│   └── LogFile_*.log             # Логи выполнения (создаются автоматически)
+│
+├── tests/
+│   ├── __init__.py
+│   ├── test_models.py
+│   ├── test_data_store.py
+│   └── test_heuristics.py
+│
+├── docs/
+│   ├── architecture.md
+│   ├── api_reference.md
+│   └── user_guide.md
+│
+└── output/
+    └── test_graph.html           # Выходной граф (создаётся при запуске main.py)

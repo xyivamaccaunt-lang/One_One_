@@ -1,0 +1,40 @@
+python src/cli.py
+
+  help                 — показать справку
+  reset                — сбросить к демо-данным
+  
+  add_player <id> <name> <type> [описание] — добавить игрока
+  list_players         — вывести всех игроков
+  remove_player <id>   — удалить игрока (каскадно)
+  
+  add_link <id> <src> <tgt> <type> <strength> [описание] [start] [end] — добавить связь
+  list_links           — вывести все связи
+  remove_link <id>     — удалить связь
+  
+  add_event <pid> <title> <type> <YYYY-MM-DD> [описание] — добавить событие
+  list_events          — вывести все события
+  remove_event <eid>   — удалить событие
+  
+  search <фраза>       — поиск игрока по названию
+  stats                — статистика по сущностям
+  export <путь>        — выгрузить данные в JSON
+  import <путь>        — загрузить данные из JSON
+  suggest              — предложить новые связи (эвристики)
+  exit                 — выход из CLI
+
+python src/main.py
+Граф автоматически откроется в браузере как test_graph.html.  не автоматически 
+
+В src/player_config.py содержатся демо-данные:
+
+Игроки (8 шт.):
+TechCorp (компания)
+GovAgency (государство)
+ConsultGroup (организация)
+Alex Ivanov (физлицо)
+DataFlow Labs (компания)
+CloudNet Solutions (компания)
+AI Innovations (компания)
+Digital Russia Consortium (консорциум)
+Связи (11 шт.):
+Владение, партнёрство, поставки, конкуренция, дочерняя компания, совместное предприятие, инвестиция, контракт, прочее
